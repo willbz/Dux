@@ -36,6 +36,13 @@ endif()
 include(CTest)
 
 if (BUILD_TESTING)
+    add_executable(dux_parser_tests tests/parser_tests.cpp)
+    target_link_libraries(dux_parser_tests PRIVATE dux)
+    target_include_directories(dux_parser_tests PRIVATE
+            "${CMAKE_CURRENT_SOURCE_DIR}/src"
+    )
+    add_test(NAME dux_parser COMMAND dux_parser_tests)
+
     add_executable(dux_tests tests/vm_tests.cpp)
     target_link_libraries(dux_tests PRIVATE dux)
     add_test(NAME dux_vm COMMAND dux_tests)
