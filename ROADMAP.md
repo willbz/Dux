@@ -1,6 +1,6 @@
 ## Alpha Feature Checklist
 
-**Legend:** ✅ Implemented · ⬜ Not yet implemented
+**Legend:** ✅ Implemented · 🚧 In progress · ⬜ Not yet implemented
 
 ### Basic Commands and Timing
 
@@ -35,6 +35,20 @@
 | `WHILE`     | ⬜     |
 | `END_WHILE` | ⬜     |
 
+
+## Interpreter Infrastructure
+
+| Feature                      | Status | Description                                                                       |
+|------------------------------|--------|-----------------------------------------------------------------------------------|
+| Language spec                | ⬜     | Explicit syntax, numeric behavior, whitespace, and timing semantics               |
+| Parsing                      | 🚧     | Parse commands, expressions, and blocks before execution                          |
+| Diagnostics                  | 🚧     | Provide stable error codes, messages, locations, and validation without execution |
+| Cooperative execution        | 🚧     | Support bounded steps and nonblocking waits                                       |
+| Runtime lifecycle            | 🚧     | Handle cancellation, cleanup, and reset                                           |
+| Host interface and C API     | 🚧     | Define embedding and callback contract                                            |
+| Embedded resource management | 🚧     | Bound memory and execution costs                                                  |
+| Testing and robustness       | 🚧     | Tests for normal executio, invalid input, and failure paths                       |
+| Build and distribution       | 🚧     | Support CI, embedded builds, and packageing                                       |
 
 ## Longer-Term Roadmap
 

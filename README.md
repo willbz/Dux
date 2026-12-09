@@ -18,7 +18,7 @@ potential future integration target.
 
 # Feature Checklist
 
-**Legend:** ✅ Implemented · ⬜ Not yet implemented
+**Legend:** ✅ Implemented · 🚧 In progress · ⬜ Not yet implemented
 
 | Feature                | Status | Description                      |
 |------------------------|--------|----------------------------------|
